@@ -662,7 +662,13 @@
 "emlakjet:20151282": 1796050032,
 "emlakjet:20151081": 1796050032,
 "emlakjet:20150922": 1796050032,
-"emlakjet:20150914": 1796050032
+"emlakjet:20150914": 1796050032,
+"emlakjet:19012995": 1796102514,
+"emlakjet:18075678": 1796102519,
+"emlakjet:20154458": 1796102526,
+"emlakjet:20154234": 1796102534,
+"emlakjet:20142694": 1796102534,
+"emlakjet:20142644": 1796102534
 },
 "errors": {},
 "initialized": [
@@ -806,7 +812,31 @@
 "site": "emlakjet",
 "search": "Emlakjet - Payallar",
 "ts": 1795628316
+},
+{
+"id": "emlakjet:19012995",
+"title": "SIFIR BİNA",
+"price": 3600000,
+"m2": 60,
+"floor": "2.kat",
+"age": 0,
+"url": "https://www.emlakjet.com/ilan/ikamete-acik-bolgede-deniz-manzarali-cok-genis-ferah-acil-satil-19012995",
+"site": "emlakjet",
+"search": "Emlakjet - Konaklı",
+"ts": 1796102519
+},
+{
+"id": "emlakjet:20154458",
+"title": "YENİ",
+"price": 3750000,
+"m2": 95,
+"floor": "2.kat",
+"age": 0,
+"url": "https://www.emlakjet.com/ilan/bu-fiyata-yok-okullar-bolgesinde-yatirimlik-bu-fiyata-kacmazzz-20154458",
+"site": "emlakjet",
+"search": "Emlakjet - Payallar",
+"ts": 1796102529
 }
 ],
-"last_run": 1796050036
+"last_run": 1796102537
 }
