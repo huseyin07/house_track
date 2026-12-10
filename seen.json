@@ -775,7 +775,19 @@
 "emlakjet:20186383": 1796880556,
 "emlakjet:20186162": 1796880556,
 "emlakjet:20186153": 1796880556,
-"emlakjet:20186145": 1796880556
+"emlakjet:20186145": 1796880556,
+"emlakjet:20190027": 1796937479,
+"emlakjet:20188619": 1796937487,
+"emlakjet:20190872": 1796937491,
+"emlakjet:20190691": 1796937491,
+"emlakjet:20189326": 1796937491,
+"emlakjet:20188810": 1796937491,
+"emlakjet:20188668": 1796937491,
+"emlakjet:20188562": 1796937491,
+"emlakjet:20188452": 1796937491,
+"emlakjet:20187388": 1796937491,
+"emlakjet:20188963": 1796937491,
+"emlakjet:20187867": 1796937491
 },
 "errors": {},
 "initialized": [
@@ -943,7 +955,19 @@
 "site": "emlakjet",
 "search": "Emlakjet - Payallar",
 "ts": 1796102529
+},
+{
+"id": "emlakjet:20190027",
+"title": "MANZARALI",
+"price": 3165000,
+"m2": 75,
+"floor": "2.kat",
+"age": 0,
+"url": "https://www.emlakjet.com/ilan/antalya-alanya-telatiye-21-deniz-kale-manzarali-acil-20190027",
+"site": "emlakjet",
+"search": "Emlakjet - Konaklı",
+"ts": 1796937483
 }
 ],
-"last_run": 1796880560
+"last_run": 1796937495
 }
