@@ -945,7 +945,9 @@
 "emlakjet:20229962": 1797933201,
 "emlakjet:20232271": 1797960093,
 "emlakjet:20231887": 1797960093,
-"emlakjet:20231243": 1797960093
+"emlakjet:20231243": 1797960093,
+"emlakjet:20233217": 1797978310,
+"emlakjet:20233139": 1797978317
 },
 "errors": {},
 "initialized": [
@@ -1161,7 +1163,19 @@
 "site": "emlakjet",
 "search": "Emlakjet - Payallar",
 "ts": 1797861395
+},
+{
+"id": "emlakjet:20233217",
+"title": "YENİ",
+"price": 2850000,
+"m2": 50,
+"floor": "5.kat",
+"age": 1,
+"url": "https://www.emlakjet.com/ilan/payallar-da-luks-sitede-11-satilik-daire-20233217",
+"site": "emlakjet",
+"search": "Emlakjet - Payallar",
+"ts": 1797978312
 }
 ],
-"last_run": 1797960095
+"last_run": 1797978320
 }
